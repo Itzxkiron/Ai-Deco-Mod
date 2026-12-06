@@ -7,9 +7,9 @@
 		"ios": "*"
 	},
 	"version": "v1.0.0",
-	"id": "yourname.prompt-decorator",
+	"id": "NyanGDyup.ai-deco-mod",
 	"name": "Prompt Decorator",
-	"developer": "yourname",
+	"developer": "NyanGdyup",
 	"description": "Type a prompt in the editor and an AI decorates your level around your gameplay.",
 	"tags": [
 		"editor",
