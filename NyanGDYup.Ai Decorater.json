@@ -1,0 +1,45 @@
+{
+	"geode": "5.11.2",
+	"gd": {
+		"win": "*",
+		"mac": "*",
+		"android": "*",
+		"ios": "*"
+	},
+	"version": "v1.0.0",
+	"id": "yourname.prompt-decorator",
+	"name": "Prompt Decorator",
+	"developer": "yourname",
+	"description": "Type a prompt in the editor and an AI decorates your level around your gameplay.",
+	"tags": [
+		"editor",
+		"online",
+		"utility"
+	],
+	"settings": {
+		"api-key": {
+			"type": "string",
+			"name": "API Key",
+			"description": "Your Anthropic API key. Stored in plain text in the mod's save data, so don't share your save folder.",
+			"default": ""
+		},
+		"model": {
+			"type": "string",
+			"name": "Model",
+			"description": "Model used to generate decoration.",
+			"default": "claude-sonnet-5-5"
+		},
+		"catalog-model": {
+			"type": "string",
+			"name": "Catalog Model",
+			"description": "Vision model used once to describe every decoration sprite. A small, cheap model is fine.",
+			"default": "claude-haiku-5-5"
+		},
+		"api-url": {
+			"type": "string",
+			"name": "API URL",
+			"description": "Messages endpoint. Change only if you use a proxy.",
+			"default": "https://api.anthropic.com/v1/messages"
+		}
+	}
+}
